@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>lesson 4:table complex and form HTML</title>
+</head>
+<body>
+    <h1>Table Complex HTML</h1>
+    <table border="1" cellspacing="0" cellpadding="10">
+        <thead>
+            <!--baris 1-->
+            <tr></tr>
+                <th rowspan="2">Nama</th>
+                <th colspan="2">Informasi</th>
+                
+            </tr>
+            <!-- baris 2 -->
+            <tr>
+                <th>Usia</th>
+                <th>Asal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- baris 3 -->
+            <tr>
+                <td>Fina</td>
+                <td>16</td>
+                <td>Banyumas</td>
+            </tr>
+            <!-- baris 4 -->
+            <tr>
+                <td>Farah</td>
+                <td>18</td>
+                <td>Tanggerang</td>
+            </tr>
+        </tbody>
+       <tfoot>
+        <tr>
+            <td colspan="3" align="center">Data per 2025</td>
+        </tr>
+       </tfoot>
+    </table>
+    <hr>
+    <h1> From HTML</h1>
+    <p>pendaftaran siswa lintang</p>
+    <form>
+        <label for="username">Username:</label>
+        <input type="text"
+        placeholder="username..."
+        id="username" required>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email"
+        placeholder="Masukan Email"
+        id="Email" required>
+        <br>
+        <br>
+        <label
+        for="password">password
+        <input type="password"
+        placeholder="Masukan password"
+        id="password">
+        <br>
+        <br>
+        <label for="jenis kelamin">
+            jenis kelamin:</label>
+            <br>
+            <input type="radio"id="laki laki"name="jenis kelamin" value="laki laki">
+            <label for="laki laki">laki laki"</label>
+            <input type="radio"id="perempuan"name="jenis kelamin" value="perempuan">
+            <label for="perempuan">perempuan</label>
+        </body>
+        </label>
+        <br>
+        <br>
+        <label for="hobi">Hobi"</label>
+        <br>
+        <input type="checkbox" value="Nyanyi"id="Nyanyi">
+        <label for="Nyanyi">nyanyi</label>     
+        <br>
+        <input type="checkbox" value="ngoding"id="ngoding">
+        <label for="ngoding">ngoding</label>
+        <br>
+        <input type="checkbox" value="membaca"id="membaca">
+        <label for="membaca">nyanyi</label>
+        <br>
+        <br>
+        <label for="Motivasi:"></label>
+        <textarea name="Motivasi" id="Motivasi" placeholder="Motivasimu untuk join Lintang"></textarea>
+        <br>
+        <br>
+        <label for="kota">pilih asal kota</label>
+        <select name="kota" id="kota">
+        <option value="disabled selected">pilih kotamu</option>
+        <option value="jakarta">jakarta</option>
+        <option value="purwokerto">purwokerto</option>
+        <option value="surabaya">surabaya</option>
+        </select>
+        <br>
+        <br>
+        <button type="submit">kirim</button>
+
+</form>
+</html>
